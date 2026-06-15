@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pulso Urbano</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background: #111; /* base negro */
+      color: #f5f5f5;
+    }
+
+    /* Contenedor hero + menú con fondo negro sublimado */
+    .top-section {
+      background: linear-gradient(180deg, #0d0d0d, #1a1a1a); /* negro sublimado */
+      padding-bottom: 20px;
+    }
+
+    /* Hero con tu nueva imagen */
+    .hero {
+      background: url('file_00000000bc3c71fd979da7d123438e67.png') no-repeat center center;
+      background-size: contain;
+      height: 15vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(0,0,0,0.7); /* capa translúcida */
+      border-bottom: 2px solid #00e0ff;
+    }
+
+    /* Menú principal */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 24px;
+    }
+    nav a {
+      color: #00e0ff;
+      margin: 14px 26px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.3em;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* Sección principal */
+    section {
+      padding: 70px 35px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    section h2 {
+      color: #00e0ff;
+      border-left: 5px solid #00e0ff;
+      padding-left: 14px;
+      margin-bottom: 40px;
+      font-size: 2.6em;
+    }
+
+    /* Grid dinámico */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 40px;
+    }
+    .card {
+      background: linear-gradient(180deg, #1a1a1a, #0d0d0d); /* negro sublimado */
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 6px 18px rgba(0,224,255,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInUp 0.8s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 224, 255, 0.5);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #00e0ff;
+      font-size: 2em;
+    }
+    .card p {
+      font-size: 1.25em;
+      color: #ddd;
+    }
+
+    /* Pie de página */
+    footer {
+      background: linear-gradient(90deg, #0d0d0d, #1a1a1a);
+      color: #aaa;
+      text-align: center;
+      padding: 30px;
+      font-size: 1em;
+      border-top: 2px solid #00e0ff;
+      animation: fadeInUp 1.2s ease;
+    }
+    footer a {
+      color: #00e0ff;
+      text-decoration: none;
+      margin: 0 12px;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+
+    /* Animaciones */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero { height: 12vh; background-size: contain; }
+      nav { flex-direction: column; }
+      nav a { margin: 10px 0; font-size: 1.2em; }
+      section { padding: 50px 20px; }
+      .card h3 { font-size: 1.6em; }
+      .card p { font-size: 1.1em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-section">
+    <div class="hero"></div>
+    <nav>
+      <a href="#">Deportes</a>
+      <a href="#">Locales</a>
+      <a href="#">Provinciales</a>
+      <a href="#">Nacionales</a>
+      <a href="#">Clima</a>
+      <a href="#">Política</a>
+      <a href="#">Cultura</a>
+      <a href="#">Juventud</a>
+      <a href="#">Educación</a>
+      <a href="#">Trabajo</a>
+    </nav>
+  </div>
+
+  <section>
+    <h2>Noticias destacadas</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Gran evento comunitario</h3>
+        <p>La comunidad se reunió en la plaza central con música, deporte y cultura.</p>
+      </div>
+      <div class="card">
+        <h3>Juventud en acción</h3>
+        <p>Estudiantes organizaron una feria de proyectos innovadores.</p>
+      </div>
+      <div class="card">
+        <h3>Cultura</h3>
+        <p>Artistas locales compartieron música y teatro en un evento que fortaleció la identidad comunitaria.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Pulso Urbano | Hipólito Yrigoyen, Misiones</p>
+    <p>
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Contacto</a>
+    </p>
+  </footer>
+</body>
+</html>
